@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про нас - Світ Технологій</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { display: grid; grid-template-columns: 1fr 2fr 1fr; grid-template-rows: auto auto auto; min-height: 100vh; gap: 0; }
+        .header-x { background-color: #e3f2fd; border: 2px solid #000; padding: 20px; display: flex; align-items: center; }
+        .header-x h1 { font-size: 1.5em; color: #1565c0; }
+        .block-1 { background-color: #e3f2fd; border: 2px solid #000; border-left: none; padding: 20px; display: flex; align-items: center; justify-content: center; grid-column: 2 / 4; }
+        .block-2 { background-color: #ffe0b2; border: 2px solid #000; border-top: none; padding: 20px; grid-row: 2; }
+        .block-3 { background-color: #e8f5e9; border: 2px solid #000; border-top: none; border-left: none; padding: 20px; grid-column: 2 / 4; }
+        .middle-container { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; border: 2px solid #000; border-top: none; border-left: none; grid-column: 2 / 4; }
+        .block-4 { background-color: #f3e5f5; border-right: 2px solid #000; border-bottom: 2px solid #000; padding: 20px; }
+        .block-5 { background-color: #ffe0b2; border-bottom: 2px solid #000; padding: 20px; }
+        .block-6 { background-color: #e8f5e9; padding: 20px; grid-column: 1 / 3; }
+        .block-7 { background-color: #e3f2fd; border: 2px solid #000; border-top: none; padding: 20px; grid-column: 1 / 4; }
+        .header-y { background-color: white; border: 2px solid #000; padding: 10px 20px; display: inline-block; margin-left: 60%; }
+        .header-y h2 { font-size: 1.2em; color: #1565c0; }
+        nav ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+        nav ul li a { display: block; padding: 10px 15px; background-color: #1565c0; color: white; text-decoration: none; border-radius: 5px; transition: background-color 0.3s; }
+        nav ul li a:hover { background-color: #0d47a1; }
+        nav ul li a.active { background-color: #0d47a1; font-weight: bold; }
+        p { margin-bottom: 15px; text-align: justify; }
+        h3 { color: #1565c0; margin-bottom: 10px; }
+        ul.content-list { margin-left: 20px; margin-bottom: 15px; }
+        ul.content-list li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header-x"><h1>Світ Технологій</h1></div>
+    <div class="block-1"><h2>Про нашу компанію</h2></div>
+
+    <div class="block-2">
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html" class="active">Про нас</a></li>
+                <li><a href="services.html">Послуги</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="block-3">
+        <h3>Наша місія</h3>
+        <p>Ми прагнемо зробити передові технології доступними для кожного. Наша компанія була заснована з метою подолання цифрового розриву та надання якісних технологічних рішень для бізнесу та приватних осіб.</p>
+        <p>Понад 10 років досвіду в ІТ-індустрії дозволяють нам впевнено йти вперед, пропонуючи інноваційні рішення та підтримку на найвищому рівні.</p>
+    </div>
+
+    <div class="middle-container">
+        <div class="block-4">
+            <h3>Наша історія</h3>
+            <p>Заснована у 2015 році невеликою групою ентузіастів, наша компанія виросла в провідного постачальника ІТ-рішень. Ми почали з розробки веб-додатків та поступово розширили спектр послуг.</p>
+            <p>Сьогодні ми обслуговуємо понад 500 клієнтів по всьому світу, пропонуючи комплексні рішення від консалтингу до повної реалізації проєктів.</p>
+        </div>
+
+        <div class="block-5">
+            <h3>Наші цінності</h3>
+            <ul class="content-list">
+                <li>Інновації та креативність</li>
+                <li>Якість та надійність</li>
+                <li>Клієнтоорієнтованість</li>
+                <li>Професіоналізм</li>
+                <li>Постійний розвиток</li>
+            </ul>
+        </div>
+
+        <div class="block-6">
+            <h3>Команда експертів</h3>
+            <p>У нашій команді працюють досвідчені фахівці з різних галузей ІТ: програмісти, дизайнери, аналітики та менеджери проєктів. Разом ми створюємо продукти, які змінюють індустрію.</p>
+        </div>
+    </div>
+
+    <div class="block-7">
+        <div class="header-y"><h2>Зв'яжіться з нами</h2></div>
+        <p style="margin-top: 20px;">© 2025 Світ Технологій. Усі права захищені.</p>
+    </div>
+</div>
+</body>
+</html>
